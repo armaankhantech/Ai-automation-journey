@@ -105,7 +105,7 @@ Goal: First freelance client by Month 3. First product by Month 6.
 | Day 65 | Desktop AI automation is way harder than opening websites. Here is the brutal truth about building a real Jarvis. |
 | Day 66 | I pushed my personal AI assistant, JARVIS, to GitHub. 🤖   |
 | Day 67 | Today I built a mini Recurring Operations Automation System using Google Sheets + Google Apps Script.  |
-| Day 68 |    |
+| Day 68 | I went to learn about AI. I came back thinking about the hardware powering it. ⚡   |
 ---
 
 ## Tech Stac- 
