@@ -1,4 +1,6 @@
-
+## Armaan khan
+Learning AI AUTOMATIONS.
+--- 
 
 ## Who I Am 
 20-year-old CS student from Pune, India.
